@@ -1,0 +1,38 @@
+# Gradle / Android
+.gradle/
+.kotlin/
+/build/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Local / IDE / OS
+local.properties
+*.iml
+/.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Signing / Secrets / Env
+keystore.properties
+*.jks
+*.keystore
+*.pem
+*.p12
+.env
+.env.*
+!.env.example
+
+# Python / Generated caches / Exports / Logs
+__pycache__/
+*.pyc
+*.log
+*.pdf

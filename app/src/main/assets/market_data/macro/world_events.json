@@ -1,0 +1,205 @@
+[
+  {
+    "date": "2008-03-17",
+    "title": "ベアー・スターンズ危機",
+    "detail": "JPモルガンによる救済買収合意・世界金融不安が拡大",
+    "category": "WORLD",
+    "impact": "NEGATIVE"
+  },
+  {
+    "date": "2008-09-15",
+    "title": "リーマン・ブラザーズ破綻",
+    "detail": "米大手投資銀行が破産法申請、世界同時株安・円高急進",
+    "category": "WORLD",
+    "impact": "NEGATIVE"
+  },
+  {
+    "date": "2008-12-16",
+    "title": "FRB 実質ゼロ金利導入",
+    "detail": "FF金利を0.00-0.25%へ引き下げ・量的緩和開始",
+    "category": "WORLD",
+    "impact": "POSITIVE"
+  },
+  {
+    "date": "2010-05-06",
+    "title": "欧州ソブリン危機・Flash Crash",
+    "detail": "ギリシャ財政危機懸念から米株が一時急落",
+    "category": "WORLD",
+    "impact": "NEGATIVE"
+  },
+  {
+    "date": "2011-03-11",
+    "title": "東日本大震災発生",
+    "detail": "東京市場急落と急激なレパトリ円高(76円台へ)",
+    "category": "WORLD",
+    "impact": "NEGATIVE"
+  },
+  {
+    "date": "2011-08-05",
+    "title": "S&P 米国債初の格下げ(AA+)",
+    "detail": "米財政上限問題を受け長期金利と株が乱高下",
+    "category": "WORLD",
+    "impact": "NEGATIVE"
+  },
+  {
+    "date": "2012-11-15",
+    "title": "アベノミクス相場始動",
+    "detail": "衆院解散を受け大胆な金融緩和期待から円安・株高へ",
+    "category": "WORLD",
+    "impact": "POSITIVE"
+  },
+  {
+    "date": "2013-04-04",
+    "title": "日銀 異次元金融緩和(黒田バズーカ)",
+    "detail": "マネタリーベース2倍目標・長期国債大規模買入を開始",
+    "category": "WORLD",
+    "impact": "POSITIVE"
+  },
+  {
+    "date": "2014-10-31",
+    "title": "日銀 ハロウィン緩和(QQE拡大)",
+    "detail": "国債買入年80兆円・ETF買入3倍増額で急伸",
+    "category": "WORLD",
+    "impact": "POSITIVE"
+  },
+  {
+    "date": "2015-08-24",
+    "title": "チャイナショック",
+    "detail": "人民元切り下げと中国株急落で世界同時株安",
+    "category": "WORLD",
+    "impact": "NEGATIVE"
+  },
+  {
+    "date": "2016-01-29",
+    "title": "日銀 マイナス金利導入",
+    "detail": "当座預金一部に-0.1%適用、10年JGB利回りがマイナス圏へ",
+    "category": "WORLD",
+    "impact": "MIXED"
+  },
+  {
+    "date": "2016-06-24",
+    "title": "Brexit 英国EU離脱決定",
+    "detail": "ポンド急落・一時リスクオフ円高からV字回復",
+    "category": "WORLD",
+    "impact": "NEGATIVE"
+  },
+  {
+    "date": "2016-11-09",
+    "title": "米大統領選・トランプラリー",
+    "detail": "減税とインフラ投資期待で米株・ドル円が急騰",
+    "category": "WORLD",
+    "impact": "POSITIVE"
+  },
+  {
+    "date": "2018-02-05",
+    "title": "VIXショック (米金利上昇懸念)",
+    "detail": "ボラティリティ急騰で世界株式が急調整",
+    "category": "WORLD",
+    "impact": "NEGATIVE"
+  },
+  {
+    "date": "2020-03-16",
+    "title": "コロナショック・FRB緊急利下げ",
+    "detail": "世界経済ロックダウン懸念でS&P500急落・FRB無制限QE",
+    "category": "WORLD",
+    "impact": "NEGATIVE"
+  },
+  {
+    "date": "2020-11-09",
+    "title": "コロナワクチン有効性発表",
+    "detail": "経済正常化期待でバリュー・景気敏感株が全面高",
+    "category": "WORLD",
+    "impact": "POSITIVE"
+  },
+  {
+    "date": "2022-02-24",
+    "title": "ウクライナ侵攻・資源高騰",
+    "detail": "エネルギー・穀物価格高騰でインフレ加速懸念",
+    "category": "WORLD",
+    "impact": "NEGATIVE"
+  },
+  {
+    "date": "2022-06-15",
+    "title": "FRB 0.75%大幅利上げ開始",
+    "detail": "インフレ抑制へ急ピッチの金融引締め、日米金利差で円安",
+    "category": "WORLD",
+    "impact": "MIXED"
+  },
+  {
+    "date": "2022-12-20",
+    "title": "日銀 YCC許容変動幅拡大",
+    "detail": "長期金利上限を0.25%→0.50%へ実質修正、円急伸",
+    "category": "WORLD",
+    "impact": "MIXED"
+  },
+  {
+    "date": "2023-03-10",
+    "title": "米シリコンバレー銀行(SVB)破綻",
+    "detail": "米地銀信用不安から短期金融市場が動揺、安全資産買い",
+    "category": "WORLD",
+    "impact": "NEGATIVE"
+  },
+  {
+    "date": "2023-05-25",
+    "title": "生成AIブーム・NVIDIA好決算",
+    "detail": "AI半導体需要爆発がテック株・S&P500の牽引役に",
+    "category": "WORLD",
+    "impact": "POSITIVE"
+  },
+  {
+    "date": "2023-08-01",
+    "title": "フィッチ 米国債AA+格下げ",
+    "detail": "米長期金利4.5%突破を招き既発国債価格調整・円安圧力",
+    "category": "WORLD",
+    "impact": "NEGATIVE"
+  },
+  {
+    "date": "2024-03-19",
+    "title": "日銀 マイナス金利・YCC解除",
+    "detail": "17年ぶりの利上げ実施、金融正常化ステージへ移行",
+    "category": "WORLD",
+    "impact": "MIXED"
+  },
+  {
+    "date": "2024-08-05",
+    "title": "令和のブラックマンデー",
+    "detail": "日銀利上げと米雇用減速で円キャリー巻戻し・TOPIX急落",
+    "category": "WORLD",
+    "impact": "NEGATIVE"
+  },
+  {
+    "date": "2024-09-18",
+    "title": "FRB 0.50%大幅利下げ転換",
+    "detail": "利下げサイクル入りでソフトランディング期待が浮上",
+    "category": "WORLD",
+    "impact": "POSITIVE"
+  },
+  {
+    "date": "2024-11-06",
+    "title": "米大統領選・再び米株最高値",
+    "detail": "規制緩和期待で米株とドル高が再加速",
+    "category": "WORLD",
+    "impact": "POSITIVE"
+  },
+  {
+    "date": "2025-04-03",
+    "title": "米相互関税ショック",
+    "detail": "広範な関税発表を受けサプライチェーン・成長懸念で株安",
+    "category": "WORLD",
+    "impact": "NEGATIVE"
+  },
+  {
+    "date": "2025-05-12",
+    "title": "米中関税一時緩和合意",
+    "detail": "貿易摩擦懸念の後退によりハイテク中心に急反発",
+    "category": "WORLD",
+    "impact": "POSITIVE"
+  },
+  {
+    "date": "2026-03-18",
+    "title": "日米金利差縮小とインフレ再評価",
+    "detail": "粘着インフレ下で中央銀行の利下げペース見直しが進展",
+    "category": "WORLD",
+    "impact": "MIXED"
+  }
+]

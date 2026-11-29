@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M6.10,3.20 L17.90,3.20 Q18.80,3.20 18.80,4.10 L18.80,4.30 Q18.80,5.20 17.90,5.20 L6.10,5.20 Q5.20,5.20 5.20,4.30 L5.20,4.10 Q5.20,3.20 6.10,3.20Z M6.10,18.80 L17.90,18.80 Q18.80,18.80 18.80,19.70 L18.80,19.90 Q18.80,20.80 17.90,20.80 L6.10,20.80 Q5.20,20.80 5.20,19.90 L5.20,19.70 Q5.20,18.80 6.10,18.80Z M6.00,5.20 L8.20,5.20 L10.30,9.20 L8.70,10.60Z M8.60,13.70 L10.50,12.80 L8.20,18.80 L6.00,18.80Z M15.80,5.20 L18.00,5.20 L16.40,8.60 L14.50,8.00Z M13.80,13.80 L15.40,12.60 L18.00,18.80 L15.80,18.80Z M9.40,18.80 L12.00,15.60 L14.60,18.80Z M19.60,5.80 L15.10,6.70 L18.50,10.20Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M4.2,14.6 L9.5,10.3 L12.2,12.4 L17.4,7.6"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeColor="#FFFFFFFF" />
+</vector>
