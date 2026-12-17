@@ -22,5 +22,5 @@ jobs:
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Run ktlint, Detekt, Android Lint, Unit Tests, and Debug Build
-        run: ./gradlew ktlintCheck detekt lintDevDebug testDevDebugUnitTest assembleDevDebug
+      - name: Run ktlint, Detekt, Android Lint, Unit Tests, and Debug/Release Builds
+        run: ./gradlew ktlintCheck detekt lintDevDebug testDevDebugUnitTest assembleDevDebug assembleProdRelease
